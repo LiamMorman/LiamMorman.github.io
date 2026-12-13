@@ -114,7 +114,7 @@ Repeat for every gear. Each gear needs its own lead, since the tooth count chang
 - Slicer settings I started from: first layer line width 0.42 mm, first layer and outer wall speeds of about 30 mm/s, slice gap closing radius about 0.01 mm, and a small elephant foot compensation.
 - Dry your filament. Moisture-damaged PLA strings across small gaps and welds gears together.
 
-![3D-printed herringbone planetary gearbox keychain on a backpack](planetary-keychain-backpack.jpg)
+![3D-printed herringbone planetary gearbox keychain on a backpack](planetary-keychain-backpack.png)
 
 ## Common mistakes
 
